@@ -1,0 +1,11 @@
+{
+  "version": 2,
+  "dgSpecHash": "pPRNR4BVKz8=",
+  "success": true,
+  "projectFilePath": "C:\\Users\\ketha\\Downloads\\WinIsland\\WinIsland\\WinIsland.csproj",
+  "expectedPackageFiles": [
+    "C:\\Users\\ketha\\.nuget\\packages\\microsoft.net.illink.tasks\\8.0.32\\microsoft.net.illink.tasks.8.0.32.nupkg.sha512",
+    "C:\\Users\\ketha\\.nuget\\packages\\microsoft.windows.sdk.net.ref\\10.0.19041.57\\microsoft.windows.sdk.net.ref.10.0.19041.57.nupkg.sha512"
+  ],
+  "logs": []
+}

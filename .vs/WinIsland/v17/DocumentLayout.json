@@ -1,0 +1,58 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\ketha\\Downloads\\WinIsland\\WinIsland\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{A8C6AE11-BAB2-6087-7828-79FEE0AD240F}|WinIsland.csproj|c:\\users\\ketha\\downloads\\winisland\\winisland\\mediatimeline.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A8C6AE11-BAB2-6087-7828-79FEE0AD240F}|WinIsland.csproj|solutionrelative:mediatimeline.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A8C6AE11-BAB2-6087-7828-79FEE0AD240F}|WinIsland.csproj|c:\\users\\ketha\\downloads\\winisland\\winisland\\mediasessionselection.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A8C6AE11-BAB2-6087-7828-79FEE0AD240F}|WinIsland.csproj|solutionrelative:mediasessionselection.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "MediaTimeline.cs",
+              "DocumentMoniker": "C:\\Users\\ketha\\Downloads\\WinIsland\\WinIsland\\MediaTimeline.cs",
+              "RelativeDocumentMoniker": "MediaTimeline.cs",
+              "ToolTip": "C:\\Users\\ketha\\Downloads\\WinIsland\\WinIsland\\MediaTimeline.cs",
+              "RelativeToolTip": "MediaTimeline.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-13T15:59:26.822Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{aa2115a1-9712-457b-9047-dbb71ca2cdd2}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "MediaSessionSelection.cs",
+              "DocumentMoniker": "C:\\Users\\ketha\\Downloads\\WinIsland\\WinIsland\\MediaSessionSelection.cs",
+              "RelativeDocumentMoniker": "MediaSessionSelection.cs",
+              "ToolTip": "C:\\Users\\ketha\\Downloads\\WinIsland\\WinIsland\\MediaSessionSelection.cs",
+              "RelativeToolTip": "MediaSessionSelection.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-13T16:07:22.652Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
